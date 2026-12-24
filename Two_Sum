@@ -1,0 +1,8 @@
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        mp={}
+        for i,num in enumerate(nums):
+            ans=target-num
+            if ans in mp:
+                return [mp[ans],i]
+            mp[num]=i
